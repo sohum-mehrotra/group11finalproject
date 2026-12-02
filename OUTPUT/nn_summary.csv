@@ -1,0 +1,2 @@
+Model,Best hyperparameters,Feature set,ROC-AUC,Accuracy,Recall (Dropout),F1 (Dropout),TN,FP,FN,TP
+Neural Network (PyTorch MLP),"hidden=[32], dropout=0.4, lr=0.001, weight_decay=0.0001, batch=64",All 36 features,0.925 ± 0.013,0.869 ± 0.012,0.828 ± 0.028,0.802 ± 0.019,2132,270,195,942
