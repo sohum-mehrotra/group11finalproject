@@ -1,0 +1,6 @@
+Rank,Model,Student,Hyperparameters,ROC-AUC,Accuracy,Recall (Dropout),F1 (Dropout)
+1,Neural Network (PyTorch MLP),Hayden,"hidden=[32], dropout=0.4, lr=0.001, weight_decay=0.0001, batch=64",0.925 ± 0.013,0.869 ± 0.012,0.828 ± 0.028,0.802 ± 0.019
+2,Gradient Boosting,Sohum,"{'balanced': False, 'learning_rate': 0.03, 'max_depth': 4, 'min_samples_leaf': 10, 'n_estimators': 300, 'subsample': 0.8}",0.924 ± 0.011,0.879 ± 0.007,0.740 ± 0.028,0.797 ± 0.015
+3,ElasticNet Logistic Regression,Anthony,"{'C': 0.1, 'class_weight': 'balanced', 'l1_ratio': 0.0}",0.923 ± 0.010,0.863 ± 0.015,0.815 ± 0.018,0.793 ± 0.019
+4,SVM,Anthony,"{'C': 100, 'class_weight': 'balanced', 'gamma': 0.001, 'kernel': 'rbf'}",0.922 ± 0.010,0.867 ± 0.015,0.800 ± 0.023,0.795 ± 0.021
+5,Random Forest,Sohum,"{'class_weight': None, 'max_depth': None, 'max_features': 0.3, 'min_samples_leaf': 3, 'n_estimators': 300}",0.922 ± 0.013,0.871 ± 0.005,0.715 ± 0.017,0.781 ± 0.009

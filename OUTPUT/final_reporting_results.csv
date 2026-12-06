@@ -1,0 +1,5 @@
+Metric,CV mean ± SD,Reporting set,Difference,Difference in CV SDs,Within 1 SD of CV?
+ROC-AUC,0.925 ± 0.013,0.91,-0.015,-1.17,No
+Accuracy,0.869 ± 0.012,0.851,-0.018,-1.49,No
+Recall (Dropout),0.828 ± 0.028,0.824,-0.005,-0.16,Yes
+F1 (Dropout),0.802 ± 0.019,0.78,-0.022,-1.13,No
