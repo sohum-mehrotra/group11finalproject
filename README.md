@@ -30,7 +30,7 @@ Install the packages with:
 pip install pandas numpy scikit-learn matplotlib seaborn torch jupyter
 ```
 
-**To reproduce:** clone the repository, open any notebook in `notebooks/`, and run all cells top to bottom. Notebooks read data from `../Data/` and write tables and figures to `../OUTPUT/`.
+**To reproduce:** clone the repository, open any notebook in `NOTEBOOKS/`, and run all cells top to bottom. Notebooks read data from `../Data/` and write tables and figures to `../OUTPUT/`.
 
 ### 2. Map of documentation
 
@@ -41,7 +41,7 @@ group11finalproject/
 ├── Data/
 │   ├── dropout_training.csv
 │   └── dropout_reporting.csv
-├── notebooks/
+├── NOTEBOOKS/
 │   ├── descriptive_analysis.ipynb
 │   ├── student1_ElasticNet_logistic_regression_and_SVM_anthonyzh.ipynb
 │   ├── Student2_Ensembles_Sohum.ipynb
